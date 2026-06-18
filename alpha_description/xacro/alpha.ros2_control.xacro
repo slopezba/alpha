@@ -9,6 +9,9 @@
       state_update_frequency
       initial_positions_file
       description_package
+      desired_joint_states_topic:=^|/cirtesub/alpha/desired_joint_states
+      joint_states_topic:=^|/cirtesub/stonefish/alpha/joint_states
+      normalized_joint_states_topic:=^|/cirtesub/alpha/joint_states
       use_sim:=^|false
       use_fake_hardware:=^true">
 
@@ -20,6 +23,9 @@
       <xacro:if value="$(arg use_sim)">
         <hardware>
           <plugin>alpha_hardware/alpha_stonefish_hardware</plugin>
+          <param name="desired_joint_states_topic">${desired_joint_states_topic}</param>
+          <param name="joint_states_topic">${joint_states_topic}</param>
+          <param name="normalized_joint_states_topic">${normalized_joint_states_topic}</param>
         </hardware>
       </xacro:if>
 
