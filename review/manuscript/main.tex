@@ -1,0 +1,26 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[margin=0.72in]{geometry}
+\usepackage{amsmath,booktabs,array,graphicx,xcolor,url,hyperref}
+\usepackage[numbers,sort&compress]{natbib}
+\newcommand{\stage}[1]{\textbf{#1}}
+\input{../analysis/outputs/corpus_summary.tex}
+\title{Toward Generalist Underwater Robots: A Review of Reinforcement Learning, Foundation Models, and Physical Interaction}
+\author{Anonymous review manuscript}
+\date{Protocol and seed-corpus draft --- 11 September 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Underwater autonomy has progressed from explicit hydrodynamic models and modular estimation--planning--control stacks to task-specific learning. Meanwhile, vision--language--action (VLA) policies suggest a route to transferable semantic skills, but their terrestrial assumptions conflict with underwater sensing, floating-base dynamics, sparse communication, and contact physics. This systematic/scoping review asks how these strands can support robots that both move and intervene. We provide a reproducible protocol, evidence schema, and an explicitly interim seed corpus rather than presenting incomplete retrieval as a completed systematic review. The synthesis motivates a hybrid architecture: foundation models interpret missions and propose task-space skills, while verified optimization and model-based controllers enforce dynamical and safety constraints. Current seed evidence supports a research imbalance, not yet a population estimate: direct learning studies include control/navigation but no learning-based manipulation record. The roadmap therefore treats physical interaction as a testable frontier hypothesis and specifies the evidence needed to confirm or reject it.
+\end{abstract}
+\input{sections/01_introduction}
+\input{sections/02_review_methodology}
+\input{tables/evidence_dimensions}
+\input{sections/03_traditional_methods}
+\input{sections/04_learning_methods}
+\input{sections/05_foundation_models}
+\input{sections/06_physical_interaction}
+\input{sections/07_discussion}
+\input{sections/08_conclusions}
+\bibliographystyle{plainnat}
+\bibliography{../bibliography/references}
+\end{document}

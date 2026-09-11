@@ -1,0 +1,9 @@
+criterion_id,type,criterion,rationale
+I1,inclusion,"Robotic underwater perception, estimation, planning, control, coordination, or physical interaction","Directly answers scope"
+I2,inclusion,"Generalist/foundation robotics method with explicit architectural transfer relevance","Contextual bridge evidence"
+I3,inclusion,"English scholarly full text with stable bibliographic identity","Auditable extraction"
+I4,inclusion,"Learning work published 2010-2026; foundation/generalist work emphasized 2022-2026","Temporal focus"
+E1,exclusion,"Generic underwater image processing without a robotic autonomy use case","Avoids scope inflation"
+E2,exclusion,"Non-scholarly marketing, patents, theses when a peer-reviewed version exists","Evidence quality"
+E3,exclusion,"No accessible abstract or insufficient method/evaluation information","Cannot code reliably"
+E4,exclusion,"Duplicate or superseded version","One analytical unit per work"

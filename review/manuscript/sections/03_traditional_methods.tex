@@ -1,0 +1,16 @@
+\section{Traditional Methods for Underwater Robotics}
+\subsection{Platforms and autonomy}
+UUV denotes the broad unmanned class; AUVs execute untethered missions, while ROVs retain power/communication and a human operator through a tether. Intervention AUVs (I-AUVs) and underwater vehicle--manipulator systems (UVMSs) join a floating base to one or two arms. Adding an arm does not merely add degrees of freedom: contact loads disturb the vehicle, perception must resolve task geometry, and vehicle redundancy becomes part of manipulation \citep{Antonelli2014,Cieslak1999}.
+
+\subsection{Modeling and vehicle control}
+A standard body-fixed model is
+\begin{equation}
+ M(q)\dot{\nu}+C(\nu)\nu+D(\nu)\nu+g(\eta)=\tau+\tau_{\rm env},
+\end{equation}
+where inertia (including added mass), Coriolis/centripetal terms, damping, hydrostatics, actuation, and environmental loads are separated \citep{Fossen2011}. PID is simple and field-proven; adaptive and robust/sliding-mode controllers address parameter errors; nonlinear control exploits geometry; MPC handles predictions and constraints. Their strengths are structure and analysability. Their costs are identification, estimator dependence, computation, and residual mismatch under currents, payload changes, and thruster faults.
+
+\subsection{Navigation, localization, and planning}
+INS supplies high-rate dead reckoning, DVL constrains velocity drift, pressure constrains depth, and acoustic systems provide sparse absolute fixes. Cameras and sonar support relative localization and SLAM when observability permits. Conventional autonomy connects calibrated perception to state estimation, collision-aware trajectory or mission planning, and tracking control. Interfaces aid verification, but upstream errors propagate and hand-built representations restrict novelty.
+
+\subsection{Manipulation and force interaction}
+Jacobian and operational-space control map task velocity or wrench to joint/vehicle commands. Redundancy resolution and task-priority hierarchies reconcile end-effector tracking, joint limits, visibility, and vehicle stabilization \citep{Antonelli2014}. Force, impedance, admittance, and hybrid position--force controllers regulate constrained motion. Demonstrations of autonomous docking and panel intervention establish feasibility \citep{Marani2009,Palomeras2016}, not open-world generality. Uncertain hydrodynamics, poor sensing, contact discontinuities, partial observability, and task-specific engineering motivate learning while also explaining why learned components still need model-based safeguards.

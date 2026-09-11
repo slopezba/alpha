@@ -1,0 +1,10 @@
+protocol_version: '0.1'
+stages: [traditional, learning, foundation, interaction, bridge]
+domains: [perception, control, navigation, planning, coordination, manipulation, physical_interaction, generalist]
+platforms: [AUV, ROV, UUV, I-AUV, UVMS, manipulator, terrestrial_robot, simulator]
+methods:
+  traditional: [PID, adaptive, robust, sliding_mode, MPC, task_priority, impedance]
+  learning: [supervised, self_supervised, DQN, DDPG, TD3, SAC, PPO, imitation, MARL]
+  foundation: [VFM, LLM, VLM, VLA, world_model, diffusion_policy]
+evidence: [simulation, tank, field, dataset, benchmark, conceptual]
+publication_status: [peer_reviewed, preprint]

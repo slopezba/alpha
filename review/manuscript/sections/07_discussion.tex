@@ -1,0 +1,32 @@
+\section{Discussion}
+\subsection{What has learning solved?}
+The coded seed suggests usable components in perception, simulated control, navigation, and infrastructure, but it cannot rank field maturity. ``Solved'' should require comparison with strong baselines, disturbances and sensor failures, transfer beyond the training distribution, repeated tank/field trials, and reported failures. Manipulation is underrepresented in the seed precisely where coupling, contacts, and sparse data make those criteria hardest.
+
+\subsection{Is interaction the next frontier?}
+The hypothesis is plausible for three reasons: mobility already has established model-based solutions; intervention produces direct scientific and economic utility; and contact jointly tests perception, reasoning, adaptation, and control. Alternatives matter. Persistent navigation, energy autonomy, communications, localization, and reliability may remain binding bottlenecks, and some missions need no manipulation. We therefore frame interaction as \emph{a} major frontier for generalist embodied autonomy, conditional on completed corpus counts and operational need, not the universal next step.
+
+\subsection{Why terrestrial transfer is insufficient}
+Terrestrial policies assume RGB-rich scenes, fixed bases, abundant demonstrations, low-latency compute/communication, and accessible resets. Underwater platforms encounter attenuation/backscatter, sonar geometry, currents and added mass, six-degree floating bases, expensive field data, pressure/corrosion, and weak communications. Consequently, naive fine-tuning can preserve semantic competence while failing at geometry or dynamics.
+
+An ``Underwater X-Embodiment'' resource should align heterogeneous AUV/ROV/UVMS episodes: synchronized raw/calibrated vision and sonar, vehicle/joint states, thruster commands, end-effector pose/wrench, tactile events, language goals, object frames, outcomes, intervention context, and licensing/provenance. Common task-space labels would support cross-embodiment learning; raw signals remain necessary for reproducibility and controller reconstruction.
+
+\subsection{A hybrid intelligence architecture}
+We propose a falsifiable division of labor:
+\begin{center}\small
+Language/mission $\downarrow$ foundation model/VLM $\downarrow$ semantic state and task plan $\downarrow$ VLA/skill policy $\downarrow$ $(\Delta x_{EE},\Delta R_{EE},F_{EE})$ or skill goals $\downarrow$ task-priority QP/MPC/whole-body control $\downarrow$ vehicle + arms.
+\end{center}
+Vision, sonar, force, tactile, and proprioceptive feedback close loops at appropriate rates. The learned layer supplies semantic adaptation; the controller enforces reachability, collision, saturation, force, and stability constraints. Experiments should compare this hybrid against end-to-end and classical stacks, including ablations of semantic priors and safety filters.
+
+\subsection{Simulation, reliability, and safety}
+A credible transfer pipeline combines multi-physics simulation, randomized dynamics/appearance/sensors, offline field data, cautious real-world fine-tuning, and held-out site/platform evaluation. Sonar, turbulent flow, deformables, tether/arm interaction, and intermittent contact need independent fidelity tests. Semantic hallucination, out-of-distribution inputs, and overconfident actions require calibrated uncertainty, abstention/recovery, runtime constraint monitors, safe sets, audit logs, and human supervisory authority. Language plans should never bypass hard control constraints.
+
+\subsection{Evidence-grounded roadmap}
+\begin{enumerate}
+\item \textbf{Assisted perception:} benchmark adapted VFMs under geographic/sensor shift.
+\item \textbf{Semantic missions:} evaluate language/VLM planning with grounded scene graphs and abstention.
+\item \textbf{Simple action:} combine VLA proposals with verified navigation and single-contact skills.
+\item \textbf{Multimodal contact:} learn aligned vision--sonar--force representations and test modality loss.
+\item \textbf{Cross embodiment:} train task-space policies across vehicle/arm geometries with standardized datasets.
+\item \textbf{Long-horizon intervention:} field-test multi-skill missions with recovery, human oversight, and outcome verification.
+\end{enumerate}
+Only stages one and fragments of two have close analogues in current underwater evidence; later stages are prospective milestones, not forecasts.
