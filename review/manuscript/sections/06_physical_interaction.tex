@@ -1,0 +1,13 @@
+\section{Physical Interaction and Underwater Manipulation}
+\subsection{Why contact changes the problem}
+Navigation maps a goal to vehicle motion. Manipulation maps a goal through perception, object/affordance understanding, contact-mode reasoning, motion, wrench, and state change. The arm and floating base exchange momentum; added mass and drag vary with configuration; contact imposes constraints; force error can damage the asset or destabilize the vehicle. Safety therefore depends on both semantic correctness (the right valve) and dynamical correctness (a safe wrench).
+
+\subsection{Systems, tasks, and control}
+I-AUV and UVMS research spans grasping/retrieval, sampling, panel docking, connector mating, and valve operations. ROV arms extend this set to cutting, cleaning, offshore maintenance, and repair, often under expert teleoperation. Autonomous panel interventions show how perception, navigation, task-priority coordination, and manipulation can be composed \citep{Palomeras2016}. Dual-arm systems can stabilize an object with one arm while operating with the other, but introduce closed-chain constraints, relative-pose objectives, collision avoidance, and larger redundancy spaces.
+
+Contact-rich tasks require force sensing or estimation and compliant behavior. Impedance specifies motion response to force; admittance turns measured force into motion; hybrid control partitions constrained and free directions. Learned residuals or policies may adapt contact and hydrodynamic uncertainty, but unbounded end-to-end exploration is inappropriate around safety-critical infrastructure.
+
+\subsection{Learning and multimodal interaction}
+A physically capable policy needs vision for appearance, sonar for range/structure in poor visibility, proprioception for body state, force/torque and tactile feedback for contact, and language/task context for intent. Fusion must preserve timing, calibration, missing-modality behavior, and uncertainty. Terrestrial imitation, diffusion, and VLA policies provide hypotheses, while current direct underwater evidence in the seed is insufficient to call learned physical interaction mature.
+
+The target is not a collection of disconnected demos (grasp, turn, cut), but a mission such as: inspect a structure, identify damage, choose a feasible intervention, acquire the tool, execute with force limits, verify the outcome, and recover. That transition makes manipulation the experimental junction of semantic reasoning, long-horizon planning, whole-body dynamics, and safety.

@@ -1,0 +1,7 @@
+search_id,date,database,query,scope,records_returned,export_file,notes
+S01,2026-09-11,IEEE Xplore,"(underwater OR AUV OR UVMS) AND (reinforcement learning OR deep learning) AND (control OR navigation OR manipulation)",2010-2026,pending,pending,"Protocol query; execute/export before final PRISMA counts"
+S02,2026-09-11,Scopus,"TITLE-ABS-KEY((underwater OR AUV OR UVMS) AND (reinforcement learning OR imitation learning OR foundation model OR vision-language))",2010-2026,pending,pending,"Protocol query"
+S03,2026-09-11,Web of Science,"TS=((underwater robot* OR AUV OR UVMS) AND (learning OR foundation model* OR manipulation))",2010-2026,pending,pending,"Protocol query"
+S04,2026-09-11,ACM Digital Library,"underwater robotics reinforcement learning foundation model",2010-2026,pending,pending,"Protocol query"
+S05,2026-09-11,arXiv,"(underwater robotics OR marine robotics) AND (VLM OR VLA OR foundation model OR world model)",2022-2026,pending,pending,"Preprints retained and labeled"
+S06,2026-09-11,Backward/forward chaining,"seed reviews and included works",all,pending,pending,"Foundational classical works allowed before 2010"

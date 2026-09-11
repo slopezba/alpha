@@ -1,0 +1,11 @@
+\section{Review Methodology}
+\subsection{Protocol and retrieval}
+This is a systematic/scoping protocol with a living evidence database. Searches target IEEE Xplore, Scopus, Web of Science, ACM Digital Library, and arXiv, supplemented by backward/forward citation chasing. The reproducible strings are preserved verbatim in \texttt{data/search\_log.csv}. Learning searches cover 2010--11 September 2026, while foundation-model searches emphasize 2022 onward; earlier sources are admitted only to establish the classical baseline.
+
+Eligible works connect a method to underwater robotic perception, estimation, navigation, planning, control, coordination, manipulation, or contact. General robotics foundation models are contextual evidence only when they expose an architectural capability or transfer issue. Generic enhancement without a robotic autonomy use case is excluded. Preprints are retained but visibly coded, never silently equated with peer-reviewed evidence.
+
+\subsection{Screening, deduplication, and extraction}
+Records are normalized by DOI, then title/year when no DOI exists. Final review practice requires two independent title/abstract screens, two full-text screens, adjudicated conflicts, and one recorded exclusion reason per full text. Extraction captures platform, primary functional domain, method, underwater/directness, evaluation environment, and publication status. One primary domain per work prevents double counting; secondary-task coding is a planned sensitivity analysis. Citation keys join the manuscript, CSV, JSON, and BibTeX.
+
+\subsection{Flow accounting and present limits}
+The flow will report database hits, duplicates, screened titles, excluded abstracts, assessed full texts, reasoned exclusions, and included works. These values remain \emph{pending} until database exports are deposited; a fabricated PRISMA diagram would be less reproducible than an incomplete but honest ledger. The present seed has \IncludedCount{} included works and supports pipeline testing and directional synthesis only. It is not a prevalence estimate. The analysis script regenerates domain counts and manuscript macros, while the validator rejects untraceable citations.
