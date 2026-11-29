@@ -5,7 +5,13 @@ controller_manager:
     forward_velocity_controller:
       type: forward_command_controller/ForwardCommandController
 
+    forward_gripper_velocity_controller:
+      type: forward_command_controller/ForwardCommandController
+
     forward_position_controller:
+      type: forward_command_controller/ForwardCommandController
+
+    forward_gripper_position_controller:
       type: forward_command_controller/ForwardCommandController
 
     joint_state_broadcaster:
@@ -20,27 +26,36 @@ controller_manager:
 forward_velocity_controller:
   ros__parameters:
     joints:
-      - axis_a
       - axis_b
       - axis_c
       - axis_d
       - axis_e
     interface_name: velocity
 
-forward_position_controller:
+forward_gripper_velocity_controller:
   ros__parameters:
     joints:
       - axis_a
+    interface_name: velocity
+
+forward_position_controller:
+  ros__parameters:
+    joints:
       - axis_b
       - axis_c
       - axis_d
       - axis_e
     interface_name: position
 
-feedback_joint_position_trajectory_controller:
+forward_gripper_position_controller:
   ros__parameters:
     joints:
       - axis_a
+    interface_name: position
+
+feedback_joint_position_trajectory_controller:
+  ros__parameters:
+    joints:
       - axis_b
       - axis_c
       - axis_d
@@ -58,7 +73,6 @@ feedback_joint_position_trajectory_controller:
 feedback_joint_velocity_trajectory_controller:
   ros__parameters:
     joints:
-      - axis_a
       - axis_b
       - axis_c
       - axis_d
@@ -73,13 +87,6 @@ feedback_joint_velocity_trajectory_controller:
     allow_nonzero_velocity_at_trajectory_end: false
     interpolation_method: splines
     gains:
-      axis_a:
-        p: 0.5
-        i: 0.0
-        d: 0.0
-        i_clamp_min: -1.0
-        i_clamp_max: 1.0
-        ff_velocity_scale: 1.0
       axis_b:
         p: 0.5
         i: 0.0

@@ -261,7 +261,7 @@
       <child link="${prefix}m1_link" />
       <origin xyz="0.02 0 0.033" rpy="0 0 2.09439" />
       <axis xyz="0 0 -1" />
-      <limit effort="9.0" lower="0.0" upper="3.22" velocity="0.5" />
+      <limit effort="9.0" lower="0.0" upper="6.10" velocity="0.5" />
     </joint>
 
     <joint name="${prefix}ee_joint" type="fixed">

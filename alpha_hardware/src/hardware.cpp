@@ -376,7 +376,7 @@ void AlphaHardware::pollState(const int freq) const
     driver_.request(alpha::driver::PacketId::kPosition, alpha::driver::DeviceId::kBendShoulder);
     driver_.request(alpha::driver::PacketId::kPosition, alpha::driver::DeviceId::kRotateBase);
 
-    std::this_thread::sleep_for(std::chrono::seconds(1 / freq));
+    std::this_thread::sleep_for(std::chrono::duration<double>(1.0 / freq));
   }
 }
 
